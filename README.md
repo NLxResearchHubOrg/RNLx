@@ -22,8 +22,18 @@ install.packages(c("R6", "httr2", "jsonlite", "tibble", "readr", "dplyr"))
 To load the client code into an ongoing analytical environment workspace:
 
 ```R
-source("RNLxV2.R")
+# Install remotes if needed
+install.packages("remotes")
 
+# Install RNLx from GitHub
+remotes::install_github("NLxResearchHubOrg/RNLx")
+```
+
+or 
+
+```R
+install.packages("devtools")
+devtools::install_github("NLxResearchHubOrg/RNLx")
 ```
 
 ---
