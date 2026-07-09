@@ -1,0 +1,45 @@
+# ==========================================
+# R User Specific and Session Files
+# ==========================================
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# ==========================================
+# RStudio Project Files
+# ==========================================
+.Rproj.user/
+
+# ==========================================
+# Package Build and Development Artifacts
+# ==========================================
+# If you convert this script into a formal package structure
+/*.Rcheck/
+/src/*.o
+/src/*.so
+/src/*.dll
+/.built_platforms
+/vignettes/*.html
+/vignettes/*.pdf
+
+# ==========================================
+# Data, Downloads, and Output Assets
+# ==========================================
+# Ignore large dataset files and downloaded API outputs
+*.csv
+*.rds
+*.RData
+*.xlsx
+*.log
+
+# Exceptions: If you intentionally want to track a small config or metadata CSV
+# !meta_config.csv
+
+# ==========================================
+# OS and Editor Specific Crap
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
